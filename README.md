@@ -1,2 +1,18 @@
 # SENSOR-SIMULATION-PROJECT-TASK-3
-A Python-based simulated sensor monitoring system that monitors temperature readings, detects abnormal conditions, generates alerts, and validates sensor logic using automated tests.
+  PROJECT OVERVIEW:
+       >  A Python-based simulated sensor monitoring system.
+
+  Features
+      > Simulates sensor readings
+      > Detects abnormal conditions
+      > Generates alerts
+      > Validates sensor logic
+Technologies Used
+         > Python
+         > JSON
+         > CSV
+Limitations
+      > Uses simulated sensor data
+      > No physical hardware required
+ 
+
